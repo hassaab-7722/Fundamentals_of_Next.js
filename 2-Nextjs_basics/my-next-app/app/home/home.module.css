@@ -1,0 +1,32 @@
+
+.container {
+  padding: 40px;
+  text-align: center;
+  background-color: #f0f7ff;
+  border-radius: 12px;
+}
+
+.heading {
+  font-size: 36px;
+  font-weight: bold;
+  color: #1d4ed8;
+  margin-bottom: 20px;
+}
+
+.paragraph {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #334155;
+  max-width: 650px;
+  margin: 0 auto 25px;
+}
+
+.link {
+  color: #2563eb;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}

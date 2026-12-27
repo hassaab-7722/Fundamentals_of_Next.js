@@ -1,19 +1,18 @@
 
 import Link from "next/link";
 
-export default function Home() {
+export default function About() {
   return (
     <main>
-      <h1>Welcome to Hassan's Next.js Journey!</h1>
+      <h1>About this course</h1>
 
       <p>
-        Hello! I'm learning React and Next.js.
-        This website is part of my web development course,
-        where I practice building modern web applications.
+        This course introduces the fundamentals of Next.js.
+        I am learning how to build modern web applications.
       </p>
 
-      <Link href="/about">
-        Go to About Page
+      <Link href="/">
+        Back to Home
       </Link>
     </main>
   );
