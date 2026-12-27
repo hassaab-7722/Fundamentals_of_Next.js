@@ -1,10 +1,12 @@
 
 import Link from "next/link";
+import Navigation from "./components/Navigation";
 import styles from "./home/home.module.css";
 
 export default function Home() {
   return (
     <main className={styles.container}>
+      <Navigation />
       <h1 className={styles.heading}>
         Welcome to Hassan's Next.js Journey!
       </h1>
